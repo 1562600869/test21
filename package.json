@@ -1,0 +1,39 @@
+{
+  "name": "distributed-crawler",
+  "version": "1.0.0",
+  "description": "分布式爬虫调度系统",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node-dev --respawn src/index.ts",
+    "worker": "ts-node-dev --respawn src/worker.ts",
+    "dashboard": "ts-node-dev --respawn src/dashboard.ts"
+  },
+  "keywords": ["crawler", "distributed", "bull", "playwright"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "bull": "^4.16.3",
+    "playwright": "^1.48.0",
+    "mongoose": "^8.7.0",
+    "express": "^4.21.0",
+    "ejs": "^3.1.10",
+    "ioredis": "^5.4.1",
+    "dotenv": "^16.4.5",
+    "crypto-js": "^4.2.0",
+    "axios": "^1.7.7",
+    "uuid": "^10.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.2",
+    "ts-node": "^10.9.2",
+    "ts-node-dev": "^2.0.0",
+    "@types/node": "^22.7.4",
+    "@types/express": "^5.0.0",
+    "@types/bull": "^4.10.0",
+    "@types/mongoose": "^5.11.97",
+    "@types/crypto-js": "^4.2.2",
+    "@types/uuid": "^10.0.0"
+  }
+}
